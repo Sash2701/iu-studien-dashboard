@@ -1,0 +1,229 @@
+{
+    "studiengang_titel": "B.Sc. Angewandte Künstliche Intelligenz",
+    "ziel_schnitt": 2.4,
+    "module": [
+        {
+            "titel": "Einführung in die Programmierung mit Python",
+            "typ": "benotet",
+            "note": 2.3,
+            "status": "abgeschlossen",
+            "semester": 1
+        },
+        {
+            "titel": "Kollaboratives Arbeiten",
+            "typ": "unbenotet",
+            "status": "anerkannt",
+            "semester": null
+        },
+        {
+            "titel": "Mathematik: Anaylsis",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 1
+        },
+        {
+            "titel": "Projekt: Objektorientierte und funktionale Programmierung mit Python",
+            "typ": "benotet",
+            "note": null,
+            "status": "aktiv",
+            "semester": 2
+        },
+        {
+            "titel": "Projekt: KI-Exzellenz mit kreativen Prompt-Techniken (Wahlpflichtmodule D)",
+            "typ": "benotet",
+            "note": null,
+            "status": "aktiv",
+            "semester": 2
+        },
+        {
+            "titel": "Artificial Intelligence",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 1
+        },
+        {
+            "titel": "Mathematik: Lineare Algebra",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 3
+        },
+        {
+            "titel": "Statistik - Wahrscheinlichkeit und deskriptive Statistik",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 3
+        },
+        {
+            "titel": "Statistik - Induktive Statistik",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 3
+        },
+        {
+            "titel": "Cloud Computing",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 4
+        },
+        {
+            "titel": "Projekt: Cloud Programming",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 4
+        },
+        {
+            "titel": "Digitale Business-Modelle (Wahlpflichtmodule D)",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 4
+        },
+        {
+            "titel": "Maschinelles Lernen - Supervised Learning",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 5
+        },
+        {
+            "titel": "Maschinelles Lernen - Unsupervised Learning und Feature Engineering",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 5
+        },
+        {
+            "titel": "Neuronale Netze und Deep Learning",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 5
+        },
+        {
+            "titel": "Einführung in Computer Vision",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 6
+        },
+        {
+            "titel": "Projekt: Computer Vision",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 6
+        },
+        {
+            "titel": "Projekt: Digitale Business-Modelle (Wahlpflichtmodule D)",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 6
+        },
+        {
+            "titel": "Projekt: Generative KI im Unternehmenskontext (Wahlpflichtmodule D)",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 6
+        },
+        {
+            "titel": "Einführung in das Reinforcement Learning",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 7
+        },
+        {
+            "titel": "Einführung in Datenschutz und IT-Sicherheit",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 7
+        },
+        {
+            "titel": "Ethische und rechtliche Aspekte in der KI",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 7
+        },
+        {
+            "titel": "Einführung in NLP",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 8
+        },
+        {
+            "titel": "Projekt: NLP",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 8
+        },
+        {
+            "titel": "Projekt: Edge AI",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 9
+        },
+        {
+            "titel": "Seminar: Ethische Innovation",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 9
+        },
+        {
+            "titel": "Augmented, Mixed, und Virtual Reality (Wahlpflichtmodule A)",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 9
+        },
+        {
+            "titel": "Projekt: X-Reality (Wahlpflichtmodule B)",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 9
+        },
+        {
+            "titel": "Personal Skills (Wahlpflichtmodule D)",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 9
+        },
+        {
+            "titel": "Model Engineering",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 10
+        },
+        {
+            "titel": "Projekt: AI in XR (Wahlpflichtmodule C)",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 10
+        },
+        {
+            "titel": "Bachelorarbeit",
+            "typ": "benotet",
+            "note": null,
+            "status": "offen",
+            "semester": 11
+        }
+    ]
+}
